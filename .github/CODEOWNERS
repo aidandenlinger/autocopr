@@ -1,3 +1,4 @@
 /.github/workflows/ @aidandenlinger
 /pyproject.toml @aidandenlinger
 /uv.lock @aidandenlinger
+/flake.lock @aidandenlinger

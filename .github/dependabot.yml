@@ -1,5 +1,7 @@
 version: 2
 updates:
+  # GitHub Actions: CI and the setup-astral action
+  # used in this action
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -12,6 +14,19 @@ updates:
     cooldown:
       default-days: 7
 
+  # Nix flake: pulls in python and uv
+  - package-ecosystem: "nix"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      flake:
+        patterns:
+          - "*"
+    cooldown:
+      default-days: 7
+
+  # Uv: Python deps (ex requests)
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
