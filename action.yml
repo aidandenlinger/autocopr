@@ -32,10 +32,11 @@ runs:
   using: composite
 
   steps:
-    - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e  # v10.3.2
+    - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e  # v10.4.1
       with:
         working-directory: ${{ github.action_path }}
-        version: "0.13.7"
+        version: "0.13.10"
+        require-checksums: true
 
     - name: Set git user to github-actions[bot]
       shell: bash
