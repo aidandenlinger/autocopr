@@ -36,6 +36,7 @@ runs:
       with:
         working-directory: ${{ github.action_path }}
         version: "0.13.10"
+        require-checksums: true
 
     - name: Set git user to github-actions[bot]
       shell: bash
