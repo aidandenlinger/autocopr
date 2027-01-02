@@ -35,8 +35,12 @@ runs:
     - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
       with:
         working-directory: ${{ github.action_path }}
-        version: "0.13.10"
+        version: "0.14.0"
         require-checksums: true
+        # setup-uv hasn't made a new release with 0.14.0 checksums yet
+        # uv 0.14.0 x86_64-unknown-linux-gnu.tar.gz checksum
+        # https://github.com/astral-sh/uv/releases/tag/0.14.0
+        checksum: "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
 
     - name: Set git user to github-actions[bot]
       shell: bash
